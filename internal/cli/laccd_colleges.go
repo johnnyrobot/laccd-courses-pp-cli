@@ -27,15 +27,6 @@ var laccdColleges = []laccdCollege{
 	{"WLAC", "wlac.elumenapp.com", "West Los Angeles College"},
 }
 
-// laccdCollegeHosts returns all 9 eLumen tenant hosts in stable order.
-func laccdCollegeHosts() []string {
-	hosts := make([]string, 0, len(laccdColleges))
-	for _, c := range laccdColleges {
-		hosts = append(hosts, c.Host)
-	}
-	return hosts
-}
-
 // resolveTenant maps a user-supplied college identifier to its eLumen tenant
 // host. It accepts the friendly code (ELAC, elac, Pierce, LAPC), the bare
 // subdomain (pierce), or the full host (pierce.elumenapp.com). Unknown values

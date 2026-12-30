@@ -137,11 +137,6 @@ func extractTransferStatus(fci map[string]json.RawMessage) string {
 	return attributeValueName(fci, "courseTransferStatus")
 }
 
-// extractGeneralEducationStatus returns courseGeneralEducationStatus, or "".
-func extractGeneralEducationStatus(fci map[string]json.RawMessage) string {
-	return attributeValueName(fci, "courseGeneralEducationStatus")
-}
-
 // attributeValueName reads an eLumen curriculum-attribute field that may be a
 // {valueName: ...} object or a bare string.
 func attributeValueName(fci map[string]json.RawMessage, key string) string {
