@@ -1347,11 +1347,8 @@ func printProvenance(cmd *cobra.Command, count int, prov DataProvenance) {
 // through so cursor/pagination fields stay accessible; non-array
 // values pass through so non-collection responses aren't reshaped.
 //
-// The wrapper-key set is intentionally narrower than
-// extractPaginatedItems (which also walks domain-specific keys like
-// "messages", "members", "values" used by social/messaging APIs).
-// This helper only flattens canonical collection envelopes for
-// --json output; the pagination walker has a broader remit.
+// Only canonical collection keys are flattened for --json output.
+// Domain-specific keys such as "messages" and "members" stay intact.
 func unwrapSingleKeyArray(data json.RawMessage) json.RawMessage {
 	leading := bytes.TrimLeft(data, " \t\r\n")
 	if len(leading) == 0 || leading[0] != '{' {
