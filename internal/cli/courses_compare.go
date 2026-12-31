@@ -47,9 +47,9 @@ func newNovelCoursesCompareCmd(flags *rootFlags) *cobra.Command {
 		Use:   "compare <subject> <number>",
 		Short: "Compare one course across LACCD colleges — units, transfer status, prerequisites",
 		Long: "Align a single subject+number across every LACCD college that has it synced locally:\n" +
-			"units, transfer status, and prerequisite count side by side. --diff-only collapses\n" +
-			"identical colleges so you see only whether (and where) they differ — the rows that\n" +
-			"break a transfer.\n\n" +
+			"units, transfer status, and prerequisite count side by side. When all colleges\n" +
+			"agree, --diff-only keeps the summary and suppresses the course rows. When they\n" +
+			"differ, it shows every college.\n\n" +
 			"Reads the local mirror. Sync the subject first, e.g.\n" +
 			"  laccd-courses-pp-cli sync --resources courses --resource-param courses:query=ACCTG\n" +
 			"For free-text discovery use 'courses search'; for one course's full record use 'courses get'.",
@@ -137,7 +137,7 @@ func newNovelCoursesCompareCmd(flags *rootFlags) *cobra.Command {
 			return printJSONFiltered(cmd.OutOrStdout(), view, flags)
 		},
 	}
-	cmd.Flags().BoolVar(&flagDiffOnly, "diff-only", false, "Collapse identical colleges; show output only when they differ")
+	cmd.Flags().BoolVar(&flagDiffOnly, "diff-only", false, "Hide course rows when all colleges agree")
 	cmd.Flags().StringVar(&dbPath, "db", "", "Local store path (default: per-user data dir)")
 	return cmd
 }

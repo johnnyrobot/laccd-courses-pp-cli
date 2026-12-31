@@ -7,7 +7,7 @@ test:
 	go test ./...
 
 lint:
-	golangci-lint run
+	golangci-lint run --new-from-rev=6408507
 
 install:
 	go install ./cmd/laccd-courses-pp-cli

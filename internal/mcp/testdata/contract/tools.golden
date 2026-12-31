@@ -1,0 +1,17 @@
+tool colleges_list | args= | required=
+tool compare_a_course_across_the_district | args=diff_only | required=
+tool config_list | args= | required=
+tool context | args= | required=
+tool courses_get | args=course_id | required=course_id
+tool courses_search | args=page,page-size,query,sort,status,tenant | required=
+tool coverage | args=agent,compact,config,csv,data-source,db,deliver,dry-run,home,human-friendly,idempotent,json,max-age,no-cache,no-color,no-input,plain,profile,quiet,rate-limit,select,timeout,yes | required=
+tool import | args=agent,args,batch-size,compact,config,csv,data-source,deliver,dry-run,home,human-friendly,idempotent,input,json,max-age,no-cache,no-color,no-input,plain,profile,quiet,rate-limit,select,timeout,yes | required=input
+tool programs_get | args=program_id | required=program_id
+tool programs_search | args=page,page-size,query,status,tenant | required=
+tool search | args=limit,query | required=query
+tool sql | args=query | required=query
+tool stats | args=agent,compact,config,csv,data-source,db,deliver,dry-run,home,human-friendly,idempotent,json,max-age,no-cache,no-color,no-input,plain,profile,quiet,rate-limit,select,timeout,yes | required=
+tool sync | args=agent,compact,concurrency,config,csv,data-source,db,deliver,dry-run,full,global-param,home,human-friendly,idempotent,json,latest-only,max-age,max-pages,no-cache,no-color,no-input,param,plain,profile,quiet,rate-limit,resource-param,resources,select,since,strict,timeout,yes | required=
+tool workflow | args=agent,compact,config,csv,data-source,deliver,dry-run,home,human-friendly,idempotent,json,max-age,no-cache,no-color,no-input,plain,profile,quiet,rate-limit,select,timeout,yes | required=
+tool workflow_archive | args=agent,compact,config,csv,data-source,db,deliver,dry-run,full,home,human-friendly,idempotent,json,max-age,no-cache,no-color,no-input,plain,profile,quiet,rate-limit,select,timeout,yes | required=
+tool workflow_status | args=agent,compact,config,csv,data-source,db,deliver,dry-run,home,human-friendly,idempotent,json,max-age,no-cache,no-color,no-input,plain,profile,quiet,rate-limit,select,timeout,yes | required=

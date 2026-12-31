@@ -1,0 +1,101 @@
+cmd laccd-courses-pp-cli | aliases= | hidden=false
+  flag --agent - bool default="false" hidden=false
+  flag --compact - bool default="false" hidden=false
+  flag --config - string default="" hidden=false
+  flag --csv - bool default="false" hidden=false
+  flag --data-source - string default="auto" hidden=false
+  flag --deliver - string default="" hidden=false
+  flag --dry-run - bool default="false" hidden=false
+  flag --home - string default="" hidden=false
+  flag --human-friendly - bool default="false" hidden=false
+  flag --idempotent - bool default="false" hidden=false
+  flag --json - bool default="false" hidden=false
+  flag --max-age - duration default="30m0s" hidden=false
+  flag --no-cache - bool default="false" hidden=false
+  flag --no-color - bool default="false" hidden=false
+  flag --no-input - bool default="false" hidden=false
+  flag --plain - bool default="false" hidden=false
+  flag --profile - string default="" hidden=false
+  flag --quiet - bool default="false" hidden=false
+  flag --rate-limit - float64 default="2" hidden=false
+  flag --select - string default="" hidden=false
+  flag --timeout - duration default="1m0s" hidden=false
+  flag --yes - bool default="false" hidden=false
+cmd laccd-courses-pp-cli agent-context | aliases= | hidden=false
+  flag --pretty - bool default="false" hidden=false
+cmd laccd-courses-pp-cli api | aliases= | hidden=false
+cmd laccd-courses-pp-cli colleges | aliases= | hidden=false
+cmd laccd-courses-pp-cli config | aliases= | hidden=false
+cmd laccd-courses-pp-cli courses | aliases= | hidden=true
+cmd laccd-courses-pp-cli courses compare | aliases= | hidden=false
+  flag --db - string default="" hidden=false
+  flag --diff-only - bool default="false" hidden=false
+cmd laccd-courses-pp-cli courses get | aliases= | hidden=false
+cmd laccd-courses-pp-cli courses prereqs | aliases= | hidden=false
+  flag --db - string default="" hidden=false
+cmd laccd-courses-pp-cli courses search | aliases= | hidden=false
+  flag --page - string default="1" hidden=false
+  flag --page-size - int default="25" hidden=false
+  flag --query - string default="" hidden=false
+  flag --sort - string default="" hidden=false
+  flag --status - string default="approved" hidden=false
+  flag --tenant - string default="" hidden=false
+cmd laccd-courses-pp-cli courses subjects | aliases= | hidden=false
+  flag --db - string default="" hidden=false
+  flag --limit - int default="200" hidden=false
+  flag --tenant - string default="" hidden=false
+cmd laccd-courses-pp-cli coverage | aliases= | hidden=false
+  flag --db - string default="" hidden=false
+cmd laccd-courses-pp-cli doctor | aliases= | hidden=false
+  flag --fail-on - string default="" hidden=false
+cmd laccd-courses-pp-cli feedback | aliases= | hidden=false
+  flag --send - bool default="false" hidden=false
+  flag --stdin - bool default="false" hidden=false
+cmd laccd-courses-pp-cli feedback list | aliases= | hidden=false
+  flag --limit - int default="20" hidden=false
+cmd laccd-courses-pp-cli import | aliases= | hidden=false
+  flag --batch-size - int default="1" hidden=false
+  flag --dry-run - bool default="false" hidden=false
+  flag --input -i string default="" hidden=false
+cmd laccd-courses-pp-cli profile | aliases= | hidden=false
+cmd laccd-courses-pp-cli profile delete | aliases= | hidden=false
+cmd laccd-courses-pp-cli profile list | aliases= | hidden=false
+cmd laccd-courses-pp-cli profile save | aliases= | hidden=false
+  flag --description - string default="" hidden=false
+cmd laccd-courses-pp-cli profile show | aliases= | hidden=false
+cmd laccd-courses-pp-cli profile use | aliases= | hidden=false
+cmd laccd-courses-pp-cli programs | aliases= | hidden=true
+cmd laccd-courses-pp-cli programs get | aliases= | hidden=false
+cmd laccd-courses-pp-cli programs search | aliases= | hidden=false
+  flag --page - string default="1" hidden=false
+  flag --page-size - int default="25" hidden=false
+  flag --query - string default="" hidden=false
+  flag --status - string default="" hidden=false
+  flag --tenant - string default="" hidden=false
+cmd laccd-courses-pp-cli search | aliases= | hidden=false
+  flag --db - string default="" hidden=false
+  flag --limit - int default="50" hidden=false
+  flag --type - string default="" hidden=false
+cmd laccd-courses-pp-cli stats | aliases= | hidden=false
+  flag --db - string default="" hidden=false
+cmd laccd-courses-pp-cli sync | aliases= | hidden=false
+  flag --concurrency - int default="4" hidden=false
+  flag --db - string default="" hidden=false
+  flag --full - bool default="false" hidden=false
+  flag --global-param - stringArray default="[]" hidden=false
+  flag --latest-only - bool default="false" hidden=false
+  flag --max-pages - int default="0" hidden=false
+  flag --param - stringArray default="[]" hidden=false
+  flag --resource-param - stringArray default="[]" hidden=false
+  flag --resources - stringSlice default="[]" hidden=false
+  flag --since - string default="" hidden=false
+  flag --strict - bool default="false" hidden=false
+cmd laccd-courses-pp-cli version | aliases= | hidden=false
+cmd laccd-courses-pp-cli which | aliases= | hidden=false
+  flag --limit - int default="3" hidden=false
+cmd laccd-courses-pp-cli workflow | aliases= | hidden=false
+cmd laccd-courses-pp-cli workflow archive | aliases= | hidden=false
+  flag --db - string default="" hidden=false
+  flag --full - bool default="false" hidden=false
+cmd laccd-courses-pp-cli workflow status | aliases= | hidden=false
+  flag --db - string default="" hidden=false
