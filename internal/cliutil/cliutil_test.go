@@ -11,17 +11,6 @@ import (
 	"time"
 )
 
-// containsString is a tiny strings.Contains alias so the test file only
-// imports the stdlib packages it otherwise uses.
-func containsString(haystack, needle string) bool {
-	for i := 0; i+len(needle) <= len(haystack); i++ {
-		if haystack[i:i+len(needle)] == needle {
-			return true
-		}
-	}
-	return false
-}
-
 // ---- AdaptiveLimiter / RateLimitError / RetryAfter / Backoff ----
 
 func TestAdaptiveLimiter_NewNilOnNonPositive(t *testing.T) {
